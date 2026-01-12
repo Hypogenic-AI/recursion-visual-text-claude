@@ -1,0 +1,1515 @@
+question_id,question,choices,correct_answer,predicted_answer,method,is_correct,has_image,has_text_context,subject,response_text,latency_ms,tokens_used,error
+1946,What is the name of the colony shown?,"['New Hampshire', 'Georgia', 'Rhode Island', 'Connecticut']",2,2,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map highlighting a specific region on the eastern coast of what appears to be the United States. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The map shows the eastern part of the United States.
+   - Several states are highlighted in green, indicating a specific area of interest.
+
+2. **Text or Labels:**
+   - There is no visible text or labels directly on the map to identify the states or regions.
+
+3. **Spatial Relationships:**
+   - Th",8127.6350021362305,1478,
+1808,What is the capital of Indiana?,"['Columbus', 'Indianapolis', 'Fort Wayne', 'Lansing']",1,1,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the United States with all the states outlined. One state, located in the Midwest region, is highlighted in a darker shade. This highlighted state is Indiana.
+
+1. **Main Elements/Objects Visible:**
+   - A map of the United States.
+   - Indiana is highlighted in a darker color compared to the rest of the states.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map.
+
+3. **Spatial Relationships:**
+   - Indiana is located in the cen",5514.941215515137,1124,
+2847,What is the capital of New Hampshire?,"['Manchester', 'Nampa', 'Concord', 'Grand Rapids']",2,2,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the United States, with each state outlined. Most of the map is shaded in green, with the exception of a few states in the northeastern region, which are highlighted in a darker shade. This suggests a focus on the northeastern states.
+
+1. **Main Elements/Objects Visible:**
+   - The map of the United States with state boundaries clearly marked.
+   - New Hampshire is highlighted in a darker shade compared to the rest of the states.
+
+2. **Text or Labels:**
+   ",8296.301364898682,1223,
+1059,What is the capital of New Hampshire?,"['Salt Lake City', 'Atlanta', 'Biloxi', 'Concord']",3,3,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the United States, with each state outlined. All states are colored in green, but New Hampshire is highlighted in a darker shade, indicating it is the focus of the question. There are no text labels or numbers visible on the map, so it does not directly provide the capital of New Hampshire.
+
+To answer the question, external knowledge is needed: the capital of New Hampshire is Concord. 
+
+The map's purpose seems to be to visually identify New Hampshire among ",5112.245082855225,986,
+3776,What is the capital of Alaska?,"['Salem', 'Helena', 'Anchorage', 'Juneau']",3,3,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the United States, highlighting all the states in green. Alaska is distinctly shown in a darker shade of green compared to the other states, which are in a lighter green. There are no text labels, numbers, or specific data visible on the map. The spatial relationship shows Alaska positioned separately from the contiguous United States, in the lower left corner of the image.
+
+To answer the question, ""What is the capital of Alaska?"" the map itself does not pr",5994.067430496216,979,
+747,What is the capital of Vermont?,"['Burlington', 'Montpelier', 'Annapolis', 'Philadelphia']",1,1,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the United States with each state outlined. All states are colored in a light green shade, except for one state in a darker green, which is Vermont. This indicates that Vermont is the focus of the map.
+
+1. **Main Elements/Objects Visible:**
+   - The map of the United States with state boundaries.
+   - Vermont is highlighted in a darker green color.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map.
+
+3. **Spatial Relationships",7482.56778717041,1195,
+3862,What is the capital of Virginia?,"['Topeka', 'Atlanta', 'Richmond', 'Nashville']",2,2,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the United States with each state outlined. One state, Virginia, is highlighted in a darker shade, indicating it is the focus of the map. There are no text labels or numbers visible on the map.
+
+To answer the question, ""What is the capital of Virginia?"" you can use the context that Virginia is highlighted. The capital of Virginia is Richmond. 
+
+Here’s a breakdown of the image:
+
+1. **Main Elements/Objects Visible**: 
+   - A map of the United States.
+   - Vir",7694.226980209351,1236,
+1506,What is the capital of Arizona?,"['Helena', 'Phoenix', 'Tucson', 'Honolulu']",1,1,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the United States with each state outlined. One state, Arizona, is highlighted in a darker shade of green compared to the rest of the states, which are in a lighter green. This indicates that Arizona is the focus of the map.
+
+1. **Main Elements/Objects Visible**: 
+   - The map of the United States with state boundaries.
+   - Arizona is distinctly highlighted.
+
+2. **Text or Labels**: 
+   - There are no visible text labels or names on the map.
+
+3. **Spatial R",7785.147666931152,1215,
+1686,Which country is highlighted?,"['Dominica', 'Saint Vincent and the Grenadines', 'Jamaica', 'Barbados']",2,2,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the Caribbean region. Here's a detailed description to help identify the highlighted country:
+
+1. **Main Elements/Objects Visible:**
+   - The map shows several islands in the Caribbean Sea.
+   - One island is highlighted in a darker green color, while others are in a lighter green.
+
+2. **Text or Labels:**
+   - There are no visible text or labels on the map.
+
+3. **Spatial Relationships:**
+   - The highlighted island is located south of Cuba and west of Hispa",6439.33629989624,1579,
+2081,What is the name of the colony shown?,"['New Hampshire', 'West Virginia', 'Virginia', 'New York']",0,0,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map highlighting a specific region in the eastern part of what appears to be the United States. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The map shows the eastern coastline of the United States.
+   - Several states are highlighted in light green, indicating a specific grouping or category.
+   - One state is highlighted in a darker green, distinguishing it from the others.
+
+2. **Text or Labels:**
+   - There are no visible text labe",7392.842054367065,1389,
+2568,What is the capital of Idaho?,"['Pierre', 'Nampa', 'Santa Fe', 'Boise']",3,3,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the United States with each state outlined. One state, Idaho, is highlighted in a darker shade compared to the rest of the states, which are in a lighter green. There are no text labels or numbers visible on the map.
+
+### Relevant Details:
+
+1. **Main Elements/Objects:**
+   - The map of the United States.
+   - Idaho is distinctly highlighted.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map.
+
+3. **Spatial Relationships:**
+   ",7194.7314739227295,1171,
+3716,What is the capital of Maryland?,"['Birmingham', 'Frankfort', 'Annapolis', 'Baltimore']",2,2,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the United States, with each state outlined. All states are colored in green, but Maryland is highlighted in a slightly darker shade, indicating it is the focus of the map. There are no text labels or numbers visible on the map, so it does not directly provide the name of Maryland's capital.
+
+To answer the question, ""What is the capital of Maryland?"" based on general knowledge: the capital of Maryland is Annapolis. The map itself does not provide this infor",5330.016613006592,1020,
+773,What is the capital of North Dakota?,"['Fargo', 'Bismarck', 'Columbus', 'Saint Louis']",1,1,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the United States with each state outlined. One state, North Dakota, is highlighted in a darker shade compared to the rest of the states, which are in a lighter green. There are no text labels or numbers visible on the map.
+
+### Relevant Details:
+
+1. **Main Elements/Objects:**
+   - The map of the United States.
+   - North Dakota is distinctly highlighted.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map.
+
+3. **Spatial Relati",7130.047082901001,1191,
+1202,Which country is highlighted?,"['Saint Vincent and the Grenadines', 'The Bahamas', 'Cuba', 'Haiti']",1,1,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map highlighting certain countries in the Caribbean region. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The map shows a portion of the Caribbean Sea and surrounding landmasses.
+   - Several islands and countries are highlighted in green.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map.
+
+3. **Spatial Relationships:**
+   - The highlighted areas include:
+     - The large island of Cuba to the west.
+    ",8978.794813156128,1777,
+1964,What is the capital of Nebraska?,"['Lincoln', 'Omaha', 'Savannah', 'Indianapolis']",0,0,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the United States with all the states outlined. One state, located in the central part of the country, is highlighted in a darker shade. This highlighted state is Nebraska.
+
+1. **Main Elements/Objects Visible:**
+   - A map of the United States with state boundaries.
+   - Nebraska is highlighted in a darker color compared to the other states.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map.
+
+3. **Spatial Relationships:**
+   ",6627.814292907715,1191,
+258,What is the capital of Florida?,"['Tampa', 'Little Rock', 'Laramie', 'Tallahassee']",3,3,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the United States with all the states outlined. Here’s a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The map shows the entire United States with each state clearly outlined.
+   - Florida is highlighted in a darker shade compared to the other states, which are in a lighter green.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map itself.
+
+3. **Spatial Relationships:**
+   - Florida is located in the southea",5938.73929977417,1190,
+79,Which country is highlighted?,"['Barbados', 'the Dominican Republic', 'Saint Lucia', 'Saint Vincent and the Grenadines']",2,2,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the Caribbean region. Here's a detailed description to help identify the highlighted country:
+
+1. **Main Elements/Objects Visible:**
+   - The map shows several islands and landmasses in the Caribbean Sea.
+   - The landmasses are colored in green, while the surrounding water is blue.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map.
+
+3. **Spatial Relationships:**
+   - The highlighted area is a small island located in the east",6660.778045654297,1683,
+1003,What is the capital of Colorado?,"['Boulder', 'Denver', 'Provo', 'Lincoln']",1,1,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the United States with all the states outlined. One state, located in the central-western part of the country, is highlighted in a darker shade. This highlighted state is Colorado.
+
+1. **Main Elements/Objects Visible:**
+   - A map of the United States.
+   - Individual state boundaries are visible.
+   - Colorado is highlighted in a darker color compared to the other states.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map.
+
+3",6975.839138031006,1256,
+3320,What is the capital of Washington?,"['Helena', 'Olympia', 'Spokane', 'Seattle']",1,1,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the United States, with each state outlined. The state of Washington is highlighted in a darker shade compared to the rest of the states, which are in a lighter green. This suggests that Washington is the focus of the map.
+
+1. **Main Elements/Objects Visible**: 
+   - The map of the United States with state boundaries.
+   - Washington state is distinctly highlighted.
+
+2. **Text or Labels**: 
+   - There are no visible text labels or names on the map.
+
+3. **Sp",6974.4873046875,1200,
+1308,What is the name of the colony shown?,"['Massachusetts', 'Maryland', 'New York', 'Rhode Island']",3,0,Visual-RLM-Lite,False,True,False,social science,"[Image Analysis]
+The image is a map highlighting a specific region on the eastern coast of what appears to be the United States. Here’s a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The map shows the eastern part of the United States.
+   - A specific area is highlighted in green, indicating a region of interest.
+
+2. **Text or Labels:**
+   - There is no visible text or labels directly on the map to identify the highlighted region.
+
+3. **Spatial Relationships:**
+   - The high",8000.461578369141,1352,
+2395,What is the capital of Indiana?,"['Indianapolis', 'Lansing', 'Fort Wayne', 'Springfield']",0,0,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the United States with all the states outlined. One state, located in the Midwest region, is highlighted in a darker shade. This highlighted state is Indiana.
+
+1. **Main Elements/Objects Visible:**
+   - A map of the United States with state boundaries.
+   - Indiana is highlighted in a darker color compared to the rest of the states.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map.
+
+3. **Spatial Relationships:**
+   - Indiana",5794.167757034302,1207,
+2102,Which country is highlighted?,"['the Dominican Republic', 'Dominica', 'Trinidad and Tobago', 'Grenada']",2,2,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the Caribbean region. Here's a detailed description to help identify the highlighted country:
+
+1. **Main Elements/Objects Visible:**
+   - The map shows the Caribbean Sea with several islands.
+   - The islands are part of the Greater and Lesser Antilles.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map.
+
+3. **Spatial Relationships:**
+   - The highlighted areas are in green.
+   - The largest highlighted island is Cuba, located",10547.895908355713,1891,
+3601,What is the name of the colony shown?,"['Delaware', 'Kentucky', 'New York', 'Vermont']",2,2,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the eastern part of what is now the United States. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The map highlights a specific region along the eastern seaboard of the United States.
+   - The highlighted area is divided into two shades of green: a darker green and a lighter green.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map itself.
+
+3. **Spatial Relationships:**
+   - The darker green area is",6582.175731658936,1391,
+357,What is the name of the colony shown?,"['North Carolina', 'Mississippi', 'New York', 'Massachusetts']",2,2,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the eastern part of what is now the United States. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The map highlights a specific region along the eastern seaboard of the United States.
+   - The highlighted area is divided into two shades of green: a darker green and a lighter green.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map.
+
+3. **Spatial Relationships:**
+   - The darker green area is locate",6925.322532653809,1346,
+4001,What is the capital of Utah?,"['Denver', 'Provo', 'Salt Lake City', 'Orlando']",2,2,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the United States with all the states outlined. One state, located in the western part of the country, is highlighted in a darker shade. This highlighted state is Utah.
+
+1. **Main Elements/Objects Visible**: 
+   - The map of the United States with state boundaries.
+   - Utah is highlighted in a darker color compared to the rest of the states.
+
+2. **Text or Labels**: 
+   - There are no visible text labels or names on the map.
+
+3. **Spatial Relationships**: 
+",6945.587873458862,1213,
+1650,What is the capital of Colorado?,"['Providence', 'Baton Rouge', 'Denver', 'Colorado Springs']",2,2,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the United States with each state outlined. One state, located in the central-western part of the country, is highlighted in a darker shade. This highlighted state is Colorado.
+
+1. **Main Elements/Objects Visible:**
+   - A map of the United States.
+   - Individual states are outlined.
+   - Colorado is highlighted in a darker color.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map.
+
+3. **Spatial Relationships:**
+   - Colorado",5955.207824707031,1112,
+283,Which country is highlighted?,"['Palau', 'Nauru', 'the Federated States of Micronesia', 'New Zealand']",0,1,Visual-RLM-Lite,False,True,False,social science,"[Image Analysis]
+The image is a map highlighting a specific country in the Pacific region. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The map shows a portion of the Pacific Ocean and surrounding landmasses.
+   - Several countries and islands are visible, with one country highlighted in green.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map.
+
+3. **Spatial Relationships:**
+   - The highlighted country is located in the western Pacif",9200.86121559143,1833,
+1789,Which country is highlighted?,"['Haiti', 'Saint Lucia', 'Barbados', 'Saint Vincent and the Grenadines']",1,1,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the Caribbean region. Here's a detailed description to help identify the highlighted country:
+
+1. **Main Elements/Objects Visible:**
+   - The map shows several islands and landmasses in the Caribbean Sea.
+   - The landmasses are colored in green, while the surrounding water is blue.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map.
+
+3. **Spatial Relationships:**
+   - The highlighted area is a small island located in the east",7877.960681915283,1742,
+75,What is the capital of Massachusetts?,"['Cambridge', 'Plymouth', 'Boston', 'Dover']",2,2,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the United States, with each state outlined. Most of the states are colored in a light green shade, while one state in the northeastern part of the map is highlighted in a darker green. This highlighted state is Massachusetts.
+
+1. **Main Elements/Objects Visible:**
+   - The map of the United States with state boundaries.
+   - Massachusetts is distinctly highlighted in a darker green color.
+
+2. **Text or Labels:**
+   - There are no visible text labels or nam",6477.68497467041,1275,
+3421,What is the name of the colony shown?,"['New Jersey', 'Virginia', 'North Carolina', 'South Carolina']",1,1,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map highlighting a specific region on the eastern coast of what appears to be the United States. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The map shows the eastern part of the United States.
+   - One region is highlighted in a darker green color, while the surrounding areas are in a lighter green.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map.
+
+3. **Spatial Relationships:**
+   - The highlighted ",7088.33646774292,1314,
+2068,What is the capital of New Jersey?,"['Hartford', 'Newark', 'Trenton', 'Jersey City']",2,2,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the United States with all states highlighted in green, except for one state, which is highlighted in a darker shade. This darker-shaded state is New Jersey, located in the northeastern part of the country.
+
+1. **Main Elements/Objects Visible:**
+   - A map of the United States showing state boundaries.
+   - New Jersey is distinctly highlighted in a darker color compared to the rest of the states.
+
+2. **Text or Labels:**
+   - There are no visible text labels",7880.349636077881,1228,
+1302,Which country is highlighted?,"['Solomon Islands', 'New Zealand', 'Papua New Guinea', 'Australia']",3,3,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map highlighting certain countries in the Oceania region. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The map shows a portion of the world, focusing on the Oceania region.
+   - Several countries and islands are visible, with some highlighted in different shades of green.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map.
+
+3. **Spatial Relationships:**
+   - The largest landmass highlighted in dark green",7664.389371871948,1698,
+3014,Which country is highlighted?,"['Dominica', 'the Dominican Republic', 'Jamaica', 'Haiti']",1,1,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map highlighting a specific region in the Caribbean. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The map shows the Caribbean region, including several islands and parts of the surrounding mainland.
+   - One island is highlighted in a darker green color, while other islands are in a lighter green.
+
+2. **Text or Labels:**
+   - There are no visible text or labels on the map to identify specific countries or regions.
+
+3. **Spatial Relati",8138.2598876953125,1644,
+3547,What is the capital of Hawaii?,"['Burlington', 'Indianapolis', 'Honolulu', 'Little Rock']",2,2,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the United States, with each state outlined. All states are colored in green, with no additional markings, labels, or text visible on the map. The map includes the contiguous United States, as well as Alaska and Hawaii.
+
+1. **Main Elements/Objects Visible:**
+   - The map shows the entire United States, including all 50 states.
+   - Hawaii is depicted as a small group of islands in the bottom left corner of the map.
+
+2. **Text or Labels:**
+   - There are no ",6721.545696258545,1236,
+1271,What is the capital of Indiana?,"['Fort Wayne', 'Indianapolis', 'Pierre', 'Austin']",1,1,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the United States with all states shaded in light green, except for one state highlighted in a darker green. This highlighted state is Indiana, located in the Midwestern region of the United States. 
+
+1. **Main Elements/Objects Visible:**
+   - A map of the United States with state boundaries clearly marked.
+   - Indiana is distinctly highlighted in a darker green color.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map.
+
+3. *",6215.870141983032,1142,
+3857,What is the capital of Rhode Island?,"['Newport', 'Providence', 'Hartford', 'Concord']",1,1,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the United States, showing all 50 states outlined in green. There are no labels, text, or specific markers indicating state names or capitals. The map includes the contiguous United States, as well as Alaska and Hawaii.
+
+To answer the question about the capital of Rhode Island, you would need external knowledge, as the map itself does not provide any direct information or context clues regarding state capitals. 
+
+For reference, the capital of Rhode Island i",5742.71035194397,946,
+4159,What is the capital of Alaska?,"['Lexington', 'Sacramento', 'Salt Lake City', 'Juneau']",3,3,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the United States, highlighting all the states in green. Alaska is distinctly shown in a darker shade of green compared to the other states, which are in a lighter green. There are no text labels, numbers, or specific data visible on the map. The spatial relationship shows Alaska positioned separately from the contiguous United States, typically in the lower-left corner of such maps.
+
+To answer the question, ""What is the capital of Alaska?"" based on the con",4828.354358673096,1032,
+319,Which country is highlighted?,"['Australia', 'the Marshall Islands', 'New Zealand', 'Papua New Guinea']",2,1,Visual-RLM-Lite,False,True,False,social science,"[Image Analysis]
+The image is a map highlighting certain countries in the Oceania region. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The map shows a portion of the world, focusing on the Oceania region.
+   - Several landmasses are highlighted in green, while others are in gray.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map.
+
+3. **Spatial Relationships:**
+   - The largest highlighted landmass is Australia, located in the bottom l",8094.092130661011,1693,
+174,What is the name of the colony shown?,"['New Hampshire', 'Vermont', 'New York', 'Delaware']",2,2,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the eastern part of the United States, highlighting specific areas in different shades of green. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The map shows the eastern coastline of the United States.
+   - Two distinct shades of green are used to highlight certain areas.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map.
+
+3. **Spatial Relationships:**
+   - The darker green area is located in the n",7108.415842056274,1451,
+3614,Which state is highlighted?,"['Idaho', 'Wyoming', 'Colorado', 'Nevada']",1,1,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the United States with all states outlined. One state is highlighted in a darker shade, while the rest are in a lighter shade. Here’s a detailed description to help identify the highlighted state:
+
+1. **Main Elements/Objects Visible:**
+   - The map shows the contiguous United States, including Alaska and Hawaii.
+   - Each state is outlined, with one state highlighted in a darker color.
+
+2. **Text or Labels:**
+   - There are no text labels or names on the ma",7404.930353164673,1327,
+591,Which of these cities is marked on the map?,"['Atlanta', 'Los Angeles', 'New York City', 'Houston']",1,1,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the United States with the following details:
+
+1. **Main Elements/Objects Visible:**
+   - The map shows the outline of the United States, with each state clearly delineated.
+   - A yellow dot is marked on the map, indicating a specific location.
+
+2. **Text or Labels:**
+   - There are no text labels or city names visible on the map.
+
+3. **Spatial Relationships:**
+   - The yellow dot is located in the southwestern part of the United States.
+   - It appears to",8563.120365142822,1317,
+549,What is the capital of Iowa?,"['Jefferson City', 'Des Moines', 'Madison', 'Cedar Rapids']",1,1,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the United States with all states shaded in light green, except for one state in a darker green. Here’s a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - A map of the United States showing all 50 states.
+   - One state is highlighted in a darker green color.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map.
+
+3. **Spatial Relationships:**
+   - The highlighted state is located in the central part of the Unite",6047.51181602478,1168,
+1114,Which country is highlighted?,"['Samoa', 'Nauru', 'Tonga', 'New Zealand']",0,2,Visual-RLM-Lite,False,True,False,social science,"[Image Analysis]
+The image is a map highlighting a specific region in the Pacific Ocean. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The map shows a portion of the Pacific Ocean with several landmasses.
+   - Australia, New Zealand, and parts of Southeast Asia are visible.
+   - A small area in the Pacific Ocean is highlighted with a green box.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map.
+
+3. **Spatial Relationships:**
+   - The h",8072.88670539856,1632,
+1281,What is the name of the colony shown?,"['Connecticut', 'Vermont', 'New York', 'Pennsylvania']",2,2,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the eastern part of the United States, highlighting specific areas in different shades of green. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The map shows the eastern coastline of the United States.
+   - There are two shades of green used to highlight certain areas.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map.
+
+3. **Spatial Relationships:**
+   - The darker green area is located in the nort",8741.48678779602,1359,
+439,Which country is highlighted?,"['Jamaica', 'Grenada', 'Cuba', 'Haiti']",0,0,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the Caribbean region. Here's a detailed description to help identify the highlighted country:
+
+1. **Main Elements/Objects Visible:**
+   - The map shows several islands in the Caribbean Sea.
+   - The islands are depicted in different shades of green.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map.
+
+3. **Spatial Relationships:**
+   - The highlighted island is located south of Cuba and west of Hispaniola (which comprises Hait",7430.9210777282715,1522,
+1404,What is the capital of Massachusetts?,"['Boston', 'Chicago', 'Cambridge', 'Concord']",0,0,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the United States, with each state outlined. Here’s a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The map shows all 50 states of the United States.
+   - One state, Massachusetts, is highlighted in a darker shade compared to the rest of the states, which are in a lighter green.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map itself.
+
+3. **Spatial Relationships:**
+   - Massachusetts is located in the nor",6899.735927581787,1258,
+3153,What is the capital of Virginia?,"['Jefferson City', 'Richmond', 'Jackson', 'Norfolk']",1,1,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map of the United States with all states shaded in light green, except for one state, which is highlighted in a darker green. This highlighted state is Virginia, located on the eastern side of the map.
+
+1. **Main Elements/Objects Visible:**
+   - A map of the United States.
+   - States are outlined and filled with a light green color.
+   - Virginia is highlighted in a darker green.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map.
+
+",5119.053602218628,1158,
+1694,What is the name of the colony shown?,"['New York', 'Pennsylvania', 'Delaware', 'New Jersey']",1,1,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map highlighting a specific region in the eastern part of what is now the United States. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The map shows the eastern coastline of the United States.
+   - A specific area is highlighted in a darker green color, while the surrounding areas are in a lighter green.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map itself.
+
+3. **Spatial Relationships:**
+   - The hig",10362.45584487915,1301,
+2080,What is the name of the colony shown?,"['Delaware', 'South Carolina', 'Pennsylvania', 'New Jersey']",0,0,Visual-RLM-Lite,True,True,False,social science,"[Image Analysis]
+The image is a map highlighting a specific region along the eastern coast of what is now the United States. Here’s a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The map shows a section of the eastern United States.
+   - A group of states is highlighted in green, indicating a specific area of interest.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map itself.
+
+3. **Spatial Relationships:**
+   - The highlighted area stretches f",8033.611059188843,1456,
+3743,Which of these cities is marked on the map?,"['New York City', 'Washington, D.C.', 'Philadelphia', 'Boston']",2,3,Visual-RLM-Lite,False,True,False,social science,"[Image Analysis]
+The image is a map of the northeastern United States. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The map shows several states in the northeastern region of the United States, including parts of the Great Lakes.
+   - The states are outlined but not labeled with names or cities.
+
+2. **Text or Labels:**
+   - There are no visible text labels or city names on the map.
+
+3. **Spatial Relationships:**
+   - The map includes states like New York, Pennsylvan",7146.152496337891,1544,
+3584,"Which tense does the sentence use?
+I will pack my clothes this afternoon.","['future tense', 'past tense', 'present tense']",0,1,Visual-RLM-Lite,False,False,True,language science,"1. Identify what the question is asking: The question is asking which tense the sentence ""I will pack my clothes this afternoon"" uses.
+
+2. Extract relevant information from the background: 
+   - Future tense verbs tell you about something that is going to happen.
+   - All future-tense verbs use the word ""will.""
+
+3. Evaluate each choice:
+   - A. future tense: The sentence uses ""will,"" which indicates the future tense.
+   - B. past tense: Past tense verbs typically end in -ed or are irregular form",1942.3456192016602,432,
+3497,Which letter opening is more formal?,"['Dear Andy,', 'Dear Mr. Warren,']",1,1,Visual-RLM-Lite,True,False,True,language science,"1. Identify what the question is asking: The question is asking which letter opening is more formal.
+
+2. Extract relevant information from the background: Formal writing is used in academic and business contexts or when addressing an authority figure. It is more courteous and impersonal, avoiding overly familiar language.
+
+3. Evaluate each choice:
+   - A. Dear Andy: This opening uses a first name, which is typically more informal and suggests familiarity.
+   - B. Dear Mr. Warren: This opening us",1881.110429763794,379,
+66,Suppose Jordan decides to plant the chrysanthemums. Which result would be a cost?,"['He will save some space. The chrysanthemums will use up less space than the magnolia tree would have used up.', 'Jordan will give up the chance to look at the magnolia tree. He thinks it would have looked more beautiful than the chrysanthemums.']",1,1,Visual-RLM-Lite,True,False,True,social science,"1. Identify what the question is asking: The question is asking which result would be a cost if Jordan decides to plant the chrysanthemums.
+
+2. Extract relevant information from the background: Costs are defined as what you give up or spend when you decide to do something, involving giving up things that you want or need.
+
+3. Evaluate each choice:
+   - Choice A: ""He will save some space. The chrysanthemums will use up less space than the magnolia tree would have used up."" This describes a benefi",2131.2971115112305,467,
+262,What is the volume of a bottle of nail polish?,"['11 liters', '11 milliliters']",1,1,Visual-RLM-Lite,True,False,True,natural science,"1. Identify what the question is asking: The question is asking for the volume of a bottle of nail polish.
+
+2. Extract relevant information from the background: 
+   - Volume is a measurement of how much space something takes up.
+   - Metric units for volume include milliliters and liters.
+   - 1 liter = 1,000 milliliters.
+   - A raindrop has a volume of about 20 milliliters, and a large soda bottle has a volume of 2 liters.
+
+3. Evaluate each choice:
+   - Choice A: 11 liters. This is a very large",2322.2875595092773,478,
+2304,How long does it take to mow the lawn?,"['30 minutes', '30 seconds']",0,1,Visual-RLM-Lite,False,False,True,natural science,"1. Identify what the question is asking: The question is asking for an estimate of how long it takes to mow the lawn.
+
+2. Extract relevant information from the background: The background information explains that time is usually measured in seconds, minutes, or hours. It provides examples of activities and their typical durations: sneezing takes about 1 second, getting dressed takes about 1 minute, and baking a pie takes about 1 hour.
+
+3. Evaluate each choice:
+   - Choice A: 30 minutes. Mowing a",2427.095413208008,508,
+111,How long does it take to go for a walk with a dog?,"['13 seconds', '13 minutes']",1,1,Visual-RLM-Lite,True,False,True,natural science,"1. Identify what the question is asking: The question is asking for an estimate of how long it takes to go for a walk with a dog.
+
+2. Extract relevant information from the background: The background information provides examples of time measurements, such as 1 second to sneeze, 1 minute to get dressed, and 1 hour to bake a pie. It also explains the relationship between seconds, minutes, and hours.
+
+3. Evaluate each choice:
+   - Choice A: 13 seconds. Based on the background information, 13 second",1976.3023853302002,515,
+529,Select the desert ecosystem.,"['This ecosystem has:\na small amount of rain\ndry, thin soil\nmany different types of organisms', 'This ecosystem has:\nland that is covered with water during most of the year\nsoil that is rich in nutrients\nother water ecosystems nearby']",0,1,Visual-RLM-Lite,False,False,True,natural science,"1. Identify what the question is asking: The question is asking to select the desert ecosystem.
+
+2. Extract relevant information from the background: Deserts are characterized by being dry year-round.
+
+3. Evaluate each choice:
+   - Choice A: This ecosystem has a small amount of rain, dry, thin soil, and many different types of organisms. The small amount of rain and dry, thin soil are consistent with the characteristics of a desert ecosystem.
+   - Choice B: This ecosystem has land that is covere",1488.87038230896,368,
+3068,"Which tense does the sentence use?
+Kate needs a new pair of shoes.","['future tense', 'past tense', 'present tense']",2,2,Visual-RLM-Lite,True,False,True,language science,"1. Identify what the question is asking: The question is asking which tense the sentence ""Kate needs a new pair of shoes"" uses.
+
+2. Extract relevant information from the background: 
+   - Present tense verbs tell you about something happening now and usually have no ending or end in -s or -es.
+   - Past tense verbs tell you about something that has already happened and usually end in -ed.
+   - Future tense verbs tell you about something that is going to happen and use the word will.
+
+3. Evaluate",2680.9535026550293,494,
+2033,Which sentence is more formal?,"['Insomnia is a sleep disorder in which people have difficulty falling asleep and staying asleep.', ""People who have a sleep disorder called insomnia sometimes can't fall asleep or stay asleep.""]",0,1,Visual-RLM-Lite,False,False,True,language science,"1. Identify what the question is asking: The question is asking which sentence is more formal.
+
+2. Extract relevant information from the background: Formal writing avoids slang, idioms, conversational language, abbreviated language, overly simple or imprecise language, and contractions. Contractions should be used sparingly in formal writing.
+
+3. Evaluate each choice:
+   - Choice A: ""Insomnia is a sleep disorder in which people have difficulty falling asleep and staying asleep."" This sentence do",2488.6913299560547,469,
+3231,Which object has the most thermal energy?,"['an orange at a temperature of 64°F', 'an orange at a temperature of 57°F', 'an orange at a temperature of 68°F']",2,2,Visual-RLM-Lite,True,False,True,natural science,"1. Identify what the question is asking: The question is asking which object has the most thermal energy.
+
+2. Extract relevant information from the background: Thermal energy is the energy from the motion of particles in matter. The faster the particles move, the higher the temperature and the more thermal energy the matter has. Therefore, the object with the highest temperature will have the most thermal energy.
+
+3. Evaluate each choice:
+   - Choice A: an orange at a temperature of 64°F
+   - Ch",1579.6282291412354,361,
+2353,Which text uses the word factoid in its traditional sense?,"['As a geneticist, Jackie dislikes many popular sci-fi movies because they often present audiences with factoids that misrepresent her field.', ""As a geneticist, Jackie enjoys watching science documentaries and sharing various factoids she's learned with her colleagues.""]",0,0,Visual-RLM-Lite,True,False,True,language science,"1. Identify what the question is asking: The question is asking which text uses the word ""factoid"" in its traditional sense.
+
+2. Extract relevant information from the background: The background information explains that words can change in meaning over time, and their traditional usage is often considered more standard. The traditional sense of ""factoid"" refers to a piece of false information that is presented as a fact, while the newer sense refers to a small piece of true information.
+
+3. Eval",1826.8122673034668,522,
+3403,"Based on this information, what is Chance's phenotype for the fur texture trait?","['soft fur', 'rough fur']",1,1,Visual-RLM-Lite,True,False,True,natural science,"1. **Identify what the question is asking:** The question is asking for Chance's phenotype for the fur texture trait.
+
+2. **Extract relevant information from the background:**
+   - The gene for fur texture in dachshund dogs has two alleles: F (rough fur) and f (soft fur).
+   - The allele for rough fur (F) is dominant over the allele for soft fur (f).
+   - Chance has a heterozygous genotype Ff for the fur texture gene.
+
+3. **Evaluate each choice:**
+   - **A. soft fur:** A phenotype of soft fur wo",2712.561845779419,1017,
+3906,"Is the following trait inherited or acquired?
+Marshall has five fingers on each hand.","['acquired', 'inherited']",1,1,Visual-RLM-Lite,True,False,True,natural science,"1. Identify what the question is asking: The question is asking whether the trait of having five fingers on each hand is inherited or acquired.
+
+2. Extract relevant information from the background: 
+   - Inherited traits are passed down through families and do not need to be learned.
+   - Acquired traits are gained during a person's life and can be learned or caused by the environment.
+   - Marshall was born with five fingers on each hand.
+
+3. Evaluate each choice:
+   - Choice A (acquired): Acqu",1611.9272708892822,409,
+6,How long does it take to bake lasagna in the oven?,"['33 minutes', '33 hours']",0,1,Visual-RLM-Lite,False,False,True,natural science,"1. Identify what the question is asking: The question is asking for the duration it takes to bake lasagna in the oven.
+
+2. Extract relevant information from the background: The background information mentions that time is usually measured in seconds, minutes, or hours. It also provides examples of how long certain activities take, such as 1 hour to bake a pie in the oven.
+
+3. Evaluate each choice:
+   - Choice A: 33 minutes. This is a reasonable time frame for baking something in the oven, as it ",2373.117208480835,488,
+352,"Which tense does the sentence use?
+Hunter invited Stacy to his house.","['past tense', 'present tense', 'future tense']",0,1,Visual-RLM-Lite,False,False,True,language science,"1. Identify what the question is asking: The question is asking which tense the sentence ""Hunter invited Stacy to his house"" uses.
+
+2. Extract relevant information from the background: 
+   - Past tense verbs tell you about something that has already happened.
+   - Most past-tense verbs are regular and end in -ed.
+   - Present tense verbs tell you about something that is happening now.
+   - Most present-tense verbs have no ending, or they end in -s or -es.
+   - Future tense verbs tell you about s",2584.108829498291,514,
+1184,"What do these two changes have in common?
+bleaching clothes
+a piece of apple turning brown","['Both are only physical changes.', 'Both are caused by cooling.', 'Both are chemical changes.', 'Both are caused by heating.']",2,1,Visual-RLM-Lite,False,False,True,natural science,"1. Identify what the question is asking: The question is asking what bleaching clothes and a piece of apple turning brown have in common.
+
+2. Extract relevant information from the background: 
+   - Chemical changes involve breaking chemical bonds and forming different molecules.
+   - Physical changes do not involve breaking chemical bonds, and the types of molecules remain the same.
+   - Chemical changes can be caused by heating or cooling.
+
+3. Evaluate each choice:
+   A. Both are only physical ",1986.3717555999756,622,
+3878,"The city of Milford has been one of the world's biggest makers of cough drops for many years. But last month, Milford's cough drop factories were destroyed by floods. What will probably happen to the overall supply of cough drops?","['The supply will probably go up.', 'The supply will probably go down.']",1,1,Visual-RLM-Lite,True,False,True,social science,"1. Identify what the question is asking: The question is asking what will probably happen to the overall supply of cough drops after the destruction of Milford's cough drop factories by floods.
+
+2. Extract relevant information from the background: The background information states that overall supply goes down when there are fewer producers or suppliers. Since Milford's cough drop factories were destroyed, there are now fewer producers of cough drops.
+
+3. Evaluate each choice:
+   - A. The supply",2346.707582473755,491,
+1484,Which object has the most thermal energy?,"['a 5-kilogram gold bar at a temperature of 31°F', 'a 5-kilogram gold bar at a temperature of 17°F', 'a 5-kilogram gold bar at a temperature of 25°F']",0,2,Visual-RLM-Lite,False,False,True,natural science,"1. Identify what the question is asking:
+The question is asking which object has the most thermal energy.
+
+2. Extract relevant information from the background:
+- Thermal energy is the energy from the motion of particles in matter.
+- Temperature measures how hot or cold matter is.
+- Higher temperature means faster particle movement, more thermal energy, and higher temperature.
+- The objects are identical except for their temperatures.
+
+3. Evaluate each choice:
+- Choice A: a 5-kilogram gold bar at",1895.1504230499268,413,
+874,Select the liquid.,"['water from a faucet', 'stone statue', 'book', 'arrowhead']",0,0,Visual-RLM-Lite,True,False,True,natural science,"1. Identify what the question is asking: The question is asking us to select the liquid from the given choices.
+
+2. Extract relevant information from the background: 
+   - A liquid has a definite volume but not a definite shape. It takes the shape of its container.
+   - Examples of liquids include juice, honey, and milk.
+
+3. Evaluate each choice:
+   - A. water from a faucet: Water is a liquid. It has a definite volume but takes the shape of its container.
+   - B. stone statue: A stone statue is ",1952.8472423553467,541,
+3420,"Which type of sentence is this?
+The platypus has venom-producing glands, which are rare among mammals, but its venom is not generally lethal to humans.","['simple', 'compound-complex', 'compound', 'complex']",1,1,Visual-RLM-Lite,True,False,True,language science,"1. Identify what the question is asking: The question is asking for the type of sentence structure used in the given sentence.
+
+2. Extract relevant information from the background: 
+   - A simple sentence consists of a single independent clause.
+   - A compound sentence consists of two independent clauses joined by a coordinating conjunction.
+   - A complex sentence consists of an independent clause and a dependent clause, with the dependent clause usually beginning with a subordinating conjunct",2155.9081077575684,774,
+25,"Would you find the word streak on a dictionary page with the following guide words?
+serpent - skirt","['yes', 'no']",1,1,Visual-RLM-Lite,True,False,True,language science,"1. Identify what the question is asking: The question is asking whether the word ""streak"" would be found on a dictionary page with the guide words ""serpent"" and ""skirt.""
+
+2. Extract relevant information from the background: 
+   - Guide words indicate the first and last word on a dictionary page.
+   - Words on the page are in alphabetical order between the guide words.
+   - To determine alphabetical order, compare letters sequentially.
+
+3. Evaluate each choice:
+   - The word ""streak"" starts with ",1954.5137882232666,429,
+353,Which of the following contains a vague pronoun reference?,"['Emma took the memory card out of the digital camera and put it in her desk drawer.', 'Emma took the memory card out of the digital camera and put the card in her desk drawer.']",0,0,Visual-RLM-Lite,True,False,True,language science,"1. Identify what the question is asking:
+The question is asking which sentence contains a vague pronoun reference.
+
+2. Extract relevant information from the background:
+A vague pronoun reference occurs when a pronoun could refer to more than one possible antecedent or when a pronoun is used without its antecedent.
+
+3. Evaluate each choice:
+A. Emma took the memory card out of the digital camera and put it in her desk drawer.
+   - The pronoun ""it"" could refer to either the memory card or the digit",1714.0867710113525,540,
+2615,"Which word would you find on a dictionary page with the following guide words?
+helping - hunter","['hospital', 'hardship']",0,0,Visual-RLM-Lite,True,False,True,language science,"1. Identify what the question is asking: The question is asking which word would be found on a dictionary page with the guide words ""helping"" and ""hunter.""
+
+2. Extract relevant information from the background: The guide words ""helping"" and ""hunter"" indicate that the words on the page are in alphabetical order and fall between these two words.
+
+3. Evaluate each choice:
+   - A. hospital: The word ""hospital"" comes after ""helping"" and before ""hunter"" alphabetically. 
+   - B. hardship: The word ""hard",1695.1179504394531,376,
+794,"Does this passage describe the weather or the climate?
+Where Desmond lives, winds blowing from the northeast are rare in July.","['weather', 'climate']",1,1,Visual-RLM-Lite,True,False,True,natural science,"1. Identify what the question is asking: The question is asking whether the passage describes the weather or the climate.
+
+2. Extract relevant information from the background: 
+   - Weather is described as the atmospheric conditions at a certain place and time, which can change quickly.
+   - Climate is described as the pattern of weather in a certain place over a longer period.
+
+3. Evaluate each choice:
+   - Choice A (weather): The passage mentions winds blowing from the northeast are rare in Ju",1737.4377250671387,378,
+3754,Select the animal.,"['Sheep eat plants.', 'Chili peppers have green leaves.', 'Fir trees have green leaves.', 'Tulips have a green stem.']",0,1,Visual-RLM-Lite,False,False,True,natural science,"1. Identify what the question is asking:
+The question is asking us to select the animal from the given choices.
+
+2. Extract relevant information from the background:
+According to the background information, animals are living things that can move around on their own. They might run, swim, jump, or fly, and they eat plants or other organisms for food.
+
+3. Evaluate each choice:
+A. Sheep eat plants. - Sheep are animals that can move around and eat plants for food.
+B. Chili peppers have green leaves",1481.1303615570068,366,
+3903,Select the animal that does not have a backbone.,"['comet moth', 'tokay gecko']",0,1,Visual-RLM-Lite,False,False,True,natural science,"1. Identify what the question is asking: The question is asking to select the animal that does not have a backbone.
+
+2. Extract relevant information from the background: The background information states that some animals do not have a backbone and these animals don't have any bones. It also provides a hint that insects, spiders, and worms do not have backbones.
+
+3. Evaluate each choice:
+   - A. Comet moth: Moths are insects, and according to the hint, insects do not have backbones.
+   - B. Toka",1434.9496364593506,345,
+678,"Complete the statement.
+Sodium iodide is ().","['an elementary substance', 'a compound']",1,1,Visual-RLM-Lite,True,False,True,natural science,"1. Identify what the question is asking: The question asks whether sodium iodide is an elementary substance or a compound.
+
+2. Extract relevant information from the background: 
+   - An elementary substance is composed of only one chemical element and is represented by a chemical formula containing only one atomic symbol.
+   - A compound is composed of multiple chemical elements bonded together and is represented by a chemical formula containing multiple atomic symbols.
+
+3. Evaluate each choice:",1941.6799545288086,795,
+2209,How long is a leather belt?,"['85 kilometers', '85 centimeters']",1,1,Visual-RLM-Lite,True,False,True,natural science,"1. Identify what the question is asking: The question is asking for the length of a leather belt.
+
+2. Extract relevant information from the background: The background information explains the importance of units in measurements and provides examples of different units such as centimeters, meters, and kilometers. It emphasizes that units are necessary to understand the magnitude of a measurement.
+
+3. Evaluate each choice:
+   - Choice A: 85 kilometers. This is an extremely long length for a leathe",1754.0853023529053,469,
+1260,"Which logical fallacy is used in the text?
+I don't trust Professor Powell's findings. Another researcher at her university was caught falsifying data. So, it's likely Professor Powell has, too.","['guilt by association: a negative association intended to discredit someone or something', 'appeal to nature: the assumption that natural things are always good', 'bandwagon fallacy: the assumption that the popular choice is automatically correct']",0,0,Visual-RLM-Lite,True,False,True,language science,"To systematically approach the question:
+
+1. **Identify what the question is asking**: The question asks which logical fallacy is used in the text provided.
+
+2. **Extract relevant information from the background**: The text states, ""I don't trust Professor Powell's findings. Another researcher at her university was caught falsifying data. So, it's likely Professor Powell has, too."" This suggests a negative association between Professor Powell and another researcher at her university.
+
+3. **Evalu",3153.090715408325,696,
+3656,"Based on this information, what is this tomato plant's phenotype for the leaf type trait?","['potato leaves', 'll']",0,0,Visual-RLM-Lite,True,False,True,natural science,"1. Identify what the question is asking: The question is asking for the phenotype of the tomato plant for the leaf type trait.
+
+2. Extract relevant information from the background: 
+   - Phenotype is the observable version of a trait.
+   - The leaf type trait in tomato plants has two alleles: L for regular leaves and l for potato leaves.
+   - The tomato plant in question has potato leaves and two alleles for potato leaves.
+
+3. Evaluate each choice:
+   - Choice A: ""potato leaves"" - This describes",1552.8712272644043,574,
+2385,What information supports the conclusion that Tara acquired this trait?,"['Tara likes to visit sunflower fields.', 'Both Tara and her father grow sunflowers.', ""Last summer, Tara's neighbor showed her how to grow sunflowers.""]",2,2,Visual-RLM-Lite,True,False,True,natural science,"1. The question is asking for information that supports the conclusion that Tara acquired the trait of knowing how to grow sunflowers.
+
+2. From the background information, acquired traits are gained during a person's life either by learning or through environmental factors. They are not inherited from parents.
+
+3. Evaluate each choice:
+   - A. Tara likes to visit sunflower fields: This choice does not provide information about how Tara learned to grow sunflowers. It only indicates a preference, ",1993.9613342285156,491,
+3618,Which of the following contains a vague pronoun reference?,"['The park rangers explained to the audience that a muskrat looks like a small beaver with a rat-like tail.', 'They explained to the audience that a muskrat looks like a small beaver with a rat-like tail.']",1,1,Visual-RLM-Lite,True,False,True,language science,"1. Identify what the question is asking:
+The question is asking which of the given choices contains a vague pronoun reference.
+
+2. Extract relevant information from the background:
+A vague pronoun reference occurs when a pronoun could refer to more than one possible antecedent or when pronouns like they, them, their, theirs, it, or its are used without a clear antecedent.
+
+3. Evaluate each choice:
+A. ""The park rangers explained to the audience that a muskrat looks like a small beaver with a rat-",2041.0263538360596,593,
+2477,What information supports the conclusion that Lucia inherited this trait?,"['Lucia and her biological father wear sunglasses when they go outside.', 'Lucia has green eyes like her biological mother.', ""Lucia's neighbor has green eyes.""]",1,1,Visual-RLM-Lite,True,False,True,natural science,"1. The question is asking for information that supports the conclusion that Lucia inherited a trait.
+
+2. From the background information, inherited traits are passed down from biological parents to their offspring through genes. Inherited traits do not need to be learned.
+
+3. Evaluate each choice:
+   - A. Lucia and her biological father wear sunglasses when they go outside. 
+     - This choice describes an acquired trait (wearing sunglasses) and does not relate to inherited traits.
+   - B. Lucia",3196.1007118225098,468,
+2488,"Read the following excerpt from a student essay. How can the writer best improve his or her word choice?
+If you're ever in New York State, you should see Albany, the state capitol. When I visited last summer, I was impressed by the museums, the historic mansions and colonial homes, and other cites. The surrounding area also provides plenty of options for outdoor recreation. Nearby lakes and rivers, not to mention the majestic Adirondack Mountains, offer hiking, fishing, and canoeing opportunities.","['by reducing repetitive language', 'by fixing misused words', 'by replacing vague language']",1,1,Visual-RLM-Lite,True,False,True,language science,"1. Identify what the question is asking: The question is asking how the writer can best improve word choice in the provided excerpt from a student essay.
+
+2. Extract relevant information from the background: The background information suggests considering areas for revision such as word choice, which involves using words accurately and precisely to create clear, effective, and engaging writing.
+
+3. Evaluate each choice:
+   - A. by reducing repetitive language: The excerpt does not seem to have r",1780.3122997283936,610,
+375,How long is a human front tooth?,"['14 meters', '14 millimeters', '14 kilometers', '14 centimeters']",1,1,Visual-RLM-Lite,True,False,True,natural science,"1. Identify what the question is asking: The question is asking for the length of a human front tooth.
+
+2. Extract relevant information from the background: The background information provides a context for understanding metric units of length, such as millimeters, centimeters, meters, and kilometers. It also gives examples of objects and their lengths in these units.
+
+3. Evaluate each choice:
+   - A. 14 meters: This is an extremely large length for a human front tooth, as it is equivalent to th",2456.6149711608887,492,
+1369,What is the mass of a floor lamp?,"['11 pounds', '11 tons', '11 ounces']",0,1,Visual-RLM-Lite,False,False,True,natural science,"1. Identify what the question is asking: The question is asking for the mass of a floor lamp.
+
+2. Extract relevant information from the background: 
+   - Mass is a measurement of how much matter something contains.
+   - Customary units of mass include ounces, pounds, and tons.
+   - A slice of bread has a mass of about 1 ounce.
+   - A can of beans has a mass of about 1 pound.
+   - A small car has a mass of about 1 ton.
+
+3. Evaluate each choice:
+   - A. 11 pounds: A floor lamp is likely heavier th",1963.6130332946777,491,
+1397,"Read the following text from a student essay. How can the writer best improve his or her word choice?
+If I could invent something, I would create a really nice bicycle. My bike would have a good seat and great tires so that I could ride it anywhere. It would also have a bell and special pockets for carrying things. A special top would be wonderful, so I could ride it in the rain but also enjoy the sun. I would choose a fun color to reflect my personality. Inventing a new bike would be cool.","['by reducing repetitive language', 'by using more specific language']",1,1,Visual-RLM-Lite,True,False,True,language science,"1. Identify what the question is asking: The question is asking how the writer can best improve his or her word choice in the provided text.
+
+2. Extract relevant information from the background: The background information suggests that effective word choice involves using words accurately and precisely, avoiding excessive repetition, and creating clear, effective, and engaging writing.
+
+3. Evaluate each choice:
+   - Choice A: by reducing repetitive language. The text does have some repetitive la",2474.9739170074463,603,
+1157,"Which figure of speech is used in this text?
+As a result of the recent merger, twenty people in the regional sales division were let go. Most of the work will now be done by the marketing team.","['euphemism', 'hyperbole']",0,1,Visual-RLM-Lite,False,False,True,language science,"1. Identify what the question is asking: The question is asking which figure of speech is used in the provided text.
+
+2. Extract relevant information from the background: 
+   - A euphemism is a polite or indirect expression used to de-emphasize an unpleasant topic.
+   - Hyperbole is an obvious exaggeration not meant to be taken literally.
+
+3. Evaluate each choice:
+   - Choice A: Euphemism. The phrase ""twenty people in the regional sales division were let go"" is a polite or indirect way of saying",1799.2610931396484,461,
+2355,Select the plant.,"['Salmon swim in the water.', 'Banana trees have large leaves.', 'Koalas eat leaves.', 'Peregrine falcons walk and fly.']",1,1,Visual-RLM-Lite,True,False,True,natural science,"1. Identify what the question is asking: The question is asking us to select the plant from the given choices.
+
+2. Extract relevant information from the background: 
+   - Plants grow in the ground and might grow leaves, flowers, and fruit.
+   - Plants cannot move around on their own like animals can.
+
+3. Evaluate each choice:
+   - A. Salmon swim in the water: Salmon are animals that can move around, so this is not a plant.
+   - B. Banana trees have large leaves: Banana trees grow in the ground a",1802.574872970581,410,
+1446,"Which logical fallacy is used in the text?
+Barbara should either stop reading those sappy paranormal romance novels or finally admit that she doesn't believe in empowering women.","['false dichotomy: an argument that presents only two choices when more options exist', 'guilt by association: a negative association intended to discredit someone or something', 'circular reasoning: an argument that supports a claim with the claim itself']",0,0,Visual-RLM-Lite,True,False,True,language science,"1. Identify what the question is asking: The question is asking which logical fallacy is used in the text provided.
+
+2. Extract relevant information from the background: The background information provides descriptions of various logical fallacies, including false dichotomy, guilt by association, and circular reasoning.
+
+3. Evaluate each choice:
+   - A. false dichotomy: The text presents only two choices for Barbara—either stop reading sappy paranormal romance novels or admit she doesn't believe",2677.828550338745,654,
+2879,Select the elementary substance.,"['bromomethane (CH3Br)', 'hydrogen peroxide (H2O2)', 'rhenium (Re)']",2,1,Visual-RLM-Lite,False,False,True,natural science,"1. Identify what the question is asking: The question is asking to select the elementary substance from the given choices.
+
+2. Extract relevant information from the background: An elementary substance is made of only one chemical element and is represented by a chemical formula that contains only one symbol. A compound contains multiple symbols in its chemical formula.
+
+3. Evaluate each choice:
+   - A. bromomethane (CH3Br): The chemical formula CH3Br contains multiple symbols (C, H, Br), indicat",2112.8249168395996,674,
+839,"Using only these supplies, which question can Roger investigate with an experiment?","['Do rubber balloons or foil balloons stick to the wooden door longer after being rubbed on his hair?', 'Do rubber balloons stick to a wooden door or a metal door longer after being rubbed on his hair?', 'Do rubber balloons stick to a cotton blanket or a wooden door longer after being rubbed on his hair?']",2,2,Visual-RLM-Lite,True,False,True,natural science,"To systematically approach this question, let's follow the steps outlined:
+
+1. **Identify what the question is asking**: Roger wants to investigate what factors affect how well balloons stick to different surfaces.
+
+2. **Extract relevant information from the background**: 
+   - The independent variable is the factor that is changed or tested. In this case, it would be the different surfaces the balloons are sticking to.
+   - The dependent variable is what is measured or observed, which is how we",3108.492612838745,797,
+2937,Which text message is more formal?,"[""My apologies—I'm stuck in traffic and will be late for our meeting."", 'Oops, stuck in traffic. Will be late for our meeting. Sorry!']",0,1,Visual-RLM-Lite,False,False,True,language science,"1. Identify what the question is asking: The question is asking which text message is more formal.
+
+2. Extract relevant information from the background: Formal writing is used in academic and business contexts or when addressing an authority figure. It is more courteous and impersonal, avoiding overly familiar or conversational language. Informal writing is used in casual situations, often with familiar language, slang, idioms, abbreviations, and contractions.
+
+3. Evaluate each choice:
+   - Choi",2079.697608947754,457,
+1775,"Which word would you find on a dictionary page with the following guide words?
+beginner - bottom","['blueberry', 'baseball']",0,0,Visual-RLM-Lite,True,False,True,language science,"1. Identify what the question is asking: The question is asking which word would be found on a dictionary page with the guide words ""beginner"" and ""bottom.""
+
+2. Extract relevant information from the background: Guide words indicate the first and last word on a dictionary page, and all other words on the page are alphabetically between these guide words.
+
+3. Evaluate each choice:
+   - A. blueberry: The word ""blueberry"" comes after ""beginner"" and before ""bottom"" alphabetically. 
+   - B. baseball: ",1698.1301307678223,386,
+3920,Which object has the most thermal energy?,"['a 150-gram baked potato at a temperature of 43°C', 'a 150-gram baked potato at a temperature of 40°C', 'a 150-gram baked potato at a temperature of 26°C']",0,0,Visual-RLM-Lite,True,False,True,natural science,"1. Identify what the question is asking: The question is asking which object has the most thermal energy.
+
+2. Extract relevant information from the background: Thermal energy is the energy from the motion of particles in matter. The faster the particles move, the higher the temperature and the more thermal energy the matter has. Since the objects are identical except for their temperatures, the object with the highest temperature will have the most thermal energy.
+
+3. Evaluate each choice:
+- Cho",1776.4406204223633,395,
+2592,Which sentence is more formal?,"['Novak Electronics has a reputation for responding real quick to customer concerns and questions.', 'Novak Electronics has a reputation for responding quickly to all customer concerns and questions.']",1,1,Visual-RLM-Lite,True,False,True,language science,"1. Identify what the question is asking: The question is asking which sentence is more formal.
+
+2. Extract relevant information from the background: Formal writing avoids slang, idioms, conversational language, abbreviated language, overly simple or imprecise language, and contractions. Formal writing is used for essays, business letters, and reports.
+
+3. Evaluate each choice:
+   - Choice A: ""Novak Electronics has a reputation for responding real quick to customer concerns and questions.""
+     -",1786.240577697754,453,
+3388,"Complete the statement.
+Silver is ().","['an elementary substance', 'a compound']",0,1,Visual-RLM-Lite,False,False,True,natural science,"1. Identify what the question is asking: The question asks us to complete the statement ""Silver is ()"" by determining whether silver is an elementary substance or a compound.
+
+2. Extract relevant information from the background: 
+   - An elementary substance is made of only one chemical element and is represented by a chemical formula containing only one symbol.
+   - A compound is made of two or more chemical elements bonded together and is represented by a chemical formula containing multiple s",2484.117269515991,684,
+1600,"Based on this information, what is Nabi's phenotype for the agouti fur trait?","['not having agouti fur', 'having agouti fur']",1,1,Visual-RLM-Lite,True,False,True,natural science,"To determine Nabi's phenotype for the agouti fur trait, we need to follow these steps:
+
+1. **Identify what the question is asking**: The question asks for Nabi's phenotype for the agouti fur trait.
+
+2. **Extract relevant information from the background**:
+   - The agouti fur trait in cats is controlled by a gene with two alleles: A (dominant) and a (recessive).
+   - Nabi has the homozygous genotype AA for the agouti fur gene.
+   - A dominant allele causes its version of the trait to appear even ",2571.223258972168,1037,
+1263,"Complete the statement. Assume that Sanjay's mass did not change.
+The gravitational potential energy stored between Sanjay and Earth () as he hiked toward the summit.","['decreased', 'stayed the same', 'increased']",2,2,Visual-RLM-Lite,True,False,True,natural science,"1. **Identify what the question is asking:** The question asks how the gravitational potential energy stored between Sanjay and Earth changed as he hiked toward the summit, assuming his mass did not change.
+
+2. **Extract relevant information from the background:** 
+   - Gravitational potential energy depends on the mass of the object and the distance between the object and the center of Earth.
+   - If the distance increases, gravitational potential energy increases.
+   - Sanjay hiked up a tall m",2111.4401817321777,594,
+816,"Which word would you find on a dictionary page with the following guide words?
+plus - prospect","['pest', 'pot']",1,0,Visual-RLM-Lite,False,False,True,language science,"1. Identify what the question is asking: The question asks which word would be found on a dictionary page with the guide words ""plus"" and ""prospect.""
+
+2. Extract relevant information from the background: Guide words indicate the first and last word on a dictionary page, and all other words on the page are alphabetically between these guide words.
+
+3. Evaluate each choice:
+   - A. pest: Alphabetically, ""pest"" comes after ""plus"" because ""e"" comes after ""l"" in the alphabet. ""Pest"" also comes before",2229.497194290161,422,
+565,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,"['The magnetic force is weaker in Pair 2.', 'The strength of the magnetic force is the same in both pairs.', 'The magnetic force is weaker in Pair 1.']",2,2,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image shows two pairs of bar magnets labeled as ""Pair 1"" and ""Pair 2."" Here's a detailed description:
+
+1. **Main Elements/Objects:**
+   - Two pairs of bar magnets, each consisting of two magnets.
+
+2. **Text or Labels:**
+   - ""Pair 1"" and ""Pair 2"" are labeled above each set of magnets.
+   - Each magnet has a ""N"" (North) and ""S"" (South) pole labeled.
+
+3. **Spatial Relationships:**
+   - In ""Pair 1,"" the magnets are arranged with opposite poles facing each other (N-S and S-N) an",7668.755292892456,1695,
+1764,Which trait did Galeocerdo have? Select the trait you can observe on the fossil.,"['a round, flat body', 'fins on its back', 'gray skin']",1,1,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image shows a fossil embedded in a rock, which appears to be of a shark. Here’s a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The fossilized remains of a shark, likely a Galeocerdo, are prominently displayed. The fossil is well-preserved, showing the outline and some internal structures of the shark.
+
+2. **Text or Labels:**
+   - There are no visible text or labels in the image that provide additional information or context.
+
+3. **Spatial Relationships:*",9247.98607826233,1463,
+1115,"During this time, thermal energy was transferred from () to ().","['the surroundings . . . each pizza', 'each pizza . . . the surroundings']",1,1,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image is a table with data related to the temperature change of two pizzas. Here's a detailed description:
+
+1. **Main Elements/Objects:**
+   - The table contains information about two pizzas: one on the top and one on the bottom.
+
+2. **Text or Labels:**
+   - The table has three columns labeled as follows:
+     - ""Pizza""
+     - ""Initial temperature (°C)""
+     - ""Final temperature (°C)""
+
+3. **Spatial Relationships:**
+   - The rows are organized to show data for each pizza:
+   ",7419.6038246154785,1593,
+94,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,"['The magnetic force is stronger in Pair 1.', 'The magnetic force is stronger in Pair 2.', 'The strength of the magnetic force is the same in both pairs.']",1,1,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image shows two pairs of bar magnets labeled as ""Pair 1"" and ""Pair 2."" Here's a detailed description:
+
+1. **Main Elements/Objects:**
+   - There are two pairs of bar magnets, each consisting of two magnets.
+
+2. **Text or Labels:**
+   - The pairs are labeled as ""Pair 1"" and ""Pair 2.""
+   - Each magnet has a ""S"" (South) and ""N"" (North) pole labeled.
+
+3. **Spatial Relationships:**
+   - **Pair 1:** The magnets are arranged with opposite poles facing each other (S-N and N-S) and ar",8135.245323181152,1714,
+3899,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,"['The strength of the magnetic force is the same in both pairs.', 'The magnetic force is stronger in Pair 1.', 'The magnetic force is stronger in Pair 2.']",0,0,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image shows two pairs of bar magnets labeled as ""Pair 1"" and ""Pair 2."" Each pair consists of two magnets placed side by side with a small gap between them. Here are the details:
+
+1. **Main Elements/Objects:**
+   - There are two pairs of bar magnets.
+   - Each magnet has two colored sections: green and purple.
+
+2. **Text or Labels:**
+   - The pairs are labeled as ""Pair 1"" and ""Pair 2.""
+   - Each section of the magnets is labeled with ""S"" (South) and ""N"" (North).
+
+3. **Spatial",7470.322370529175,1616,
+2884,Which is this organism's common name?,"['Bradypus variegatus', 'brown-throated sloth']",1,1,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image shows a sloth clinging to a tree in a forested environment. Here’s a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The primary subject is a sloth, identifiable by its long limbs, curved claws, and distinctive facial markings.
+   - The sloth is holding onto a slender tree trunk with its limbs wrapped around it.
+   - The background consists of lush green foliage, indicating a tropical or subtropical forest setting.
+
+2. **Text or Labels:**
+   - There a",9127.80737876892,1372,
+517,Which continent is highlighted?,"['Australia', 'Antarctica', 'South America', 'Asia']",0,0,Visual-RLM-Lite,True,True,True,social science,"[Image Analysis]
+The image is a world map with continents and oceans depicted. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The map shows all the continents and major oceans of the world.
+   - One continent is highlighted in a darker green color compared to the rest.
+
+2. **Text or Labels:**
+   - There are no visible text labels or names on the map.
+
+3. **Spatial Relationships:**
+   - The highlighted continent is located in the Southern Hemisphere.
+   - It is positio",6796.406269073486,1230,
+3049,Compare the average kinetic energies of the particles in each sample. Which sample has the higher temperature?,"['sample A', 'sample B', 'neither; the samples have the same temperature']",0,0,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image shows two jars labeled as Sample A and Sample B, each containing particles. Here's a detailed description:
+
+1. **Main Elements/Objects:**
+   - Two jars, each containing particles represented by circles.
+   - Sample A has green circles, and Sample B has blue circles.
+
+2. **Text or Labels:**
+   - **Sample A:**
+     - Mass of each particle: 20 u
+     - Average particle speed: 1,800 m/s
+   - **Sample B:**
+     - Mass of each particle: 17 u
+     - Average particle speed: 1,",9599.66492652893,2028,
+4119,What can a pine seed grow into?,"['a female cone', 'a new plant', 'a male cone']",1,1,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image shows five pine seeds scattered on a brown, textured background. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - Five dark brown, elongated objects resembling pine seeds.
+   - The seeds have a slightly curved, teardrop shape with a textured surface.
+
+2. **Text or Labels:**
+   - There are no visible text or labels in the image.
+
+3. **Spatial Relationships:**
+   - The seeds are spread out across the image, with some overlapping slightly.
+   - T",6497.384548187256,1310,
+207,Does this passage describe the weather or the climate?,"['weather', 'climate']",0,0,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image depicts a vast landscape under a clear blue sky with wispy clouds. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - **Sky:** The sky is predominantly clear with some wispy, high-altitude clouds, likely cirrus clouds, indicating fair weather.
+   - **Landscape:** The terrain is arid and mountainous, with shades of brown and tan, suggesting a desert or semi-desert environment.
+
+2. **Text or Labels:**
+   - There are no visible text or labels in th",7822.510242462158,1390,
+1453,What can Emmet and Kathleen trade to each get what they want?,"[""Emmet can trade his tomatoes for Kathleen's broccoli."", ""Emmet can trade his tomatoes for Kathleen's sandwich."", ""Kathleen can trade her almonds for Emmet's tomatoes."", ""Kathleen can trade her broccoli for Emmet's oranges.""]",0,0,Visual-RLM-Lite,True,True,True,social science,"[Image Analysis]
+The image shows two lunch setups labeled ""Emmet's lunch"" and ""Kathleen's lunch."" Here's a detailed description:
+
+1. **Main Elements/Objects:**
+   - **Emmet's Lunch:**
+     - A bottle of water.
+     - A green lunchbox containing:
+       - A sandwich with what appears to be ham and lettuce.
+       - Cherry tomatoes.
+       - Orange slices.
+
+   - **Kathleen's Lunch:**
+     - A bottle of water.
+     - A green lunchbox containing:
+       - A sandwich with whole grain bread.
+       - ",9598.189353942871,1799,
+3519,Which is this organism's common name?,"['Gymnothorax funebris', 'green moray eel']",1,1,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image shows an underwater scene featuring a marine organism. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The central focus is a long, slender fish with a smooth, elongated body. It has a continuous dorsal fin running along its back.
+   - The fish is predominantly greenish-yellow in color.
+
+2. **Text or Labels:**
+   - There are no visible text or labels in the image.
+
+3. **Spatial Relationships:**
+   - The fish is positioned horizontally, swimmi",7182.420253753662,1236,
+45,Which property matches this object?,"['stretchy', 'blue']",0,0,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image shows a hand holding a roasted marshmallow on a stick. Here’s a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - A marshmallow that appears to be roasted, with a golden-brown, slightly charred exterior.
+   - A hand holding the marshmallow, with visible fingers.
+   - A stick or skewer inserted into the marshmallow, indicating it was likely roasted over a fire.
+
+2. **Text or Labels:**
+   - The text below the image reads ""melted marshmallow.""
+
+3. **Spatia",8168.726682662964,1295,
+1127,Which term matches the picture?,"['accuracy', 'precision']",1,1,Visual-RLM-Lite,True,True,True,language science,"[Image Analysis]
+The image shows a target with concentric circles, typically used for shooting practice. Here’s a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The target consists of alternating orange and white concentric circles.
+   - There are five black ""X"" marks on the target.
+
+2. **Text or Labels:**
+   - The ""X"" marks are the only text-like elements present.
+
+3. **Spatial Relationships:**
+   - All five ""X"" marks are clustered closely together in the upper right section ",7834.866046905518,1266,
+4028,What is the expected ratio of offspring with a gray body to offspring with a golden body? Choose the most likely ratio.,"['1:3', '2:2', '3:1', '0:4', '4:0']",2,2,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image is a Punnett square, a tool used in genetics to predict the genotypes of offspring from a particular cross or breeding experiment. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - A 2x2 grid representing the possible genotypes of offspring.
+
+2. **Text or Labels:**
+   - The top row and left column are labeled with the alleles ""B"" and ""b.""
+   - The grid contains the combinations: ""BB,"" ""Bb,"" ""Bb,"" and ""bb.""
+
+3. **Spatial Relationships:**
+   - Th",8320.409059524536,1779,
+2774,Identify the question that Justine and Ben's experiment can best answer.,"[""Does Justine's snowboard slide down a hill in less time when it has a layer of wax or when it does not have a layer of wax?"", ""Does Justine's snowboard slide down a hill in less time when it has a thin layer of wax or a thick layer of wax?""]",0,0,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image shows a person snowboarding down a snowy slope. Here’s a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - A person wearing winter clothing, including a red jacket, blue pants, and a yellow beanie, is snowboarding.
+   - The snowboarder is on a snow-covered slope, surrounded by snowbanks and trees in the background.
+
+2. **Text or Labels:**
+   - There are no visible text or labels in the image.
+
+3. **Spatial Relationships:**
+   - The snowboarder is positi",8941.797733306885,1817,
+3394,What can Joey and Darell trade to each get what they want?,"[""Joey can trade his tomatoes for Darell's sandwich."", ""Darell can trade his broccoli for Joey's oranges."", ""Darell can trade his almonds for Joey's tomatoes."", ""Joey can trade his tomatoes for Darell's broccoli.""]",3,3,Visual-RLM-Lite,True,True,True,social science,"[Image Analysis]
+The image shows two lunch setups labeled ""Joey's lunch"" and ""Darell's lunch,"" each with different food items and a bottle of water. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - **Joey's Lunch:**
+     - A bottle of water.
+     - A green lunchbox containing:
+       - A sandwich with visible layers of ham and lettuce.
+       - Cherry tomatoes.
+       - Orange slices.
+
+   - **Darell's Lunch:**
+     - A bottle of water.
+     - A green lunchbox containing",9619.312286376953,1880,
+2445,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,"['The magnitude of the magnetic force is greater in Pair 1.', 'The magnitude of the magnetic force is the same in both pairs.', 'The magnitude of the magnetic force is greater in Pair 2.']",2,2,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image shows two pairs of magnets labeled ""Pair 1"" and ""Pair 2."" Here's a detailed description:
+
+1. **Main Elements/Objects:**
+   - There are two pairs of bar magnets, each with a north (N) and south (S) pole.
+
+2. **Text or Labels:**
+   - The pairs are labeled as ""Pair 1"" and ""Pair 2.""
+   - The distance between the magnets in Pair 1 is labeled as ""1.5 cm.""
+   - The distance between the magnets in Pair 2 is labeled as ""0.65 cm.""
+
+3. **Spatial Relationships:**
+   - In Pair 1, t",8902.904987335205,1760,
+2539,Select the organism in the same genus as the gray heron.,"['Lissotriton helveticus', 'Ardea cinerea', 'Hyla cinerea']",1,1,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image shows a gray heron, a large wading bird. Here’s a detailed description to help answer the question:
+
+1. **Main Elements/Objects Visible:**
+   - The primary subject is a gray heron, characterized by its long neck, sharp beak, and slender legs. The bird is standing on one leg, which is a common posture for herons.
+
+2. **Text or Labels:**
+   - There are no visible text or labels in the image.
+
+3. **Spatial Relationships:**
+   - The heron is positioned centrally in the ima",6957.658529281616,1466,
+2692,Will these magnets attract or repel each other?,"['repel', 'attract']",0,0,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image shows two rectangular magnets, each labeled with ""N"" and ""S"" to indicate their north and south poles.
+
+1. **Main Elements/Objects Visible:**
+   - Two green rectangular magnets.
+
+2. **Text or Labels:**
+   - The top magnet is labeled with ""N"" at the top and ""S"" at the bottom.
+   - The bottom magnet is labeled with ""S"" at the top and ""N"" at the bottom.
+
+3. **Spatial Relationships:**
+   - The magnets are aligned vertically with a gap between them.
+   - The south pole (""S"")",5134.173631668091,1179,
+3535,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,"['The strength of the magnetic force is the same in both pairs.', 'The magnetic force is stronger in Pair 1.', 'The magnetic force is stronger in Pair 2.']",0,0,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image shows two pairs of bar magnets labeled as ""Pair 1"" and ""Pair 2."" Here's a detailed description:
+
+1. **Main Elements/Objects:**
+   - There are two pairs of bar magnets, each consisting of two magnets.
+
+2. **Text or Labels:**
+   - Each pair is labeled as ""Pair 1"" and ""Pair 2.""
+   - The poles of the magnets are labeled with ""N"" for North and ""S"" for South.
+
+3. **Spatial Relationships:**
+   - In **Pair 1**, the magnets are arranged with the North pole (N) of the first magn",8884.568929672241,1708,
+2478,Will these magnets attract or repel each other?,"['attract', 'repel']",0,1,Visual-RLM-Lite,False,True,True,natural science,"[Image Analysis]
+The image shows two pairs of magnets. Each pair consists of a green section labeled ""N"" and a blue section labeled ""S."" Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - Two pairs of rectangular magnets.
+
+2. **Text or Labels:**
+   - Each magnet has two sections: one labeled ""N"" (for North) and the other labeled ""S"" (for South).
+
+3. **Spatial Relationships:**
+   - The magnets are positioned horizontally.
+   - The first pair has the ""N"" section on the left",6709.488153457642,1564,
+1089,Which animal's mouth is also adapted for bottom feeding?,"['bat ray', 'emperor angelfish']",0,0,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image shows a fish with distinctive features that suggest it is adapted for bottom feeding. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The fish has a long, pointed snout with a series of barbels (whisker-like structures) hanging from it.
+   - The mouth is located on the underside of the head, which is typical for bottom feeders.
+
+2. **Text or Labels:**
+   - There are no visible text or labels in the image.
+
+3. **Spatial Relationships:**
+   - T",10363.591432571411,1450,
+426,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,"['The magnetic force is weaker in Pair 1.', 'The magnetic force is weaker in Pair 2.', 'The strength of the magnetic force is the same in both pairs.']",2,2,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image shows two pairs of bar magnets labeled as ""Pair 1"" and ""Pair 2."" Here's a detailed description:
+
+1. **Main Elements/Objects:**
+   - There are two pairs of bar magnets, each consisting of two magnets placed side by side.
+
+2. **Text or Labels:**
+   - Each magnet is divided into two colored sections: purple and blue.
+   - The purple section is labeled ""N"" (North pole), and the blue section is labeled ""S"" (South pole).
+
+3. **Spatial Relationships:**
+   - In **Pair 1**, the",8318.93801689148,1610,
+1288,"Complete the statement.
+Ethane is ().","['an elementary substance', 'a compound']",1,1,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image depicts a ball-and-stick model of a molecule. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The model consists of two central dark gray spheres connected to each other, representing carbon (C) atoms.
+   - Each carbon atom is bonded to three light gray spheres, representing hydrogen (H) atoms.
+
+2. **Text or Labels:**
+   - A legend is present on the right side of the image, indicating that dark gray spheres represent carbon (C) and light gray",6239.370346069336,1389,
+4037,Which of these states is farthest north?,"['Utah', 'Minnesota', 'Kentucky', 'Mississippi']",1,1,Visual-RLM-Lite,True,True,True,social science,"[Image Analysis]
+The image is a map of the United States with four states labeled: Minnesota, Utah, Kentucky, and Mississippi. Here’s a detailed description to help answer the question about which state is farthest north:
+
+1. **Main Elements/Objects Visible:**
+   - A map of the contiguous United States.
+   - State boundaries are outlined.
+
+2. **Text or Labels:**
+   - Four states are labeled: Minnesota, Utah, Kentucky, and Mississippi.
+
+3. **Spatial Relationships:**
+   - Minnesota is located in t",7557.5268268585205,1400,
+2275,Identify the question that Percy's experiment can best answer.,"['Can pennies hold more drops of water mixed with dish soap or water mixed with hand soap?', 'Can pennies hold more drops of pure water or water mixed with hand soap?']",1,1,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image shows a penny that has been encased in a clear, oval-shaped resin or glass-like material. Here’s a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - A penny is the central object, with its surface visible through a clear, oval-shaped encasement.
+   - The encasement appears to be a solid, transparent material, possibly resin or glass.
+
+2. **Text or Labels:**
+   - The word ""LIBERTY"" is visible on the penny.
+   - The year ""2000"" is also visible, indicating",9042.052745819092,1912,
+809,What can Marvin and Ken trade to each get what they want?,"[""Marvin can trade his tomatoes for Ken's broccoli."", ""Ken can trade his broccoli for Marvin's oranges."", ""Ken can trade his almonds for Marvin's tomatoes."", ""Marvin can trade his tomatoes for Ken's sandwich.""]",0,0,Visual-RLM-Lite,True,True,True,social science,"[Image Analysis]
+The image shows two lunch setups labeled ""Marvin's lunch"" and ""Ken's lunch,"" each with different food items and a bottle of water. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - **Marvin's Lunch:**
+     - A bottle of water.
+     - A sandwich with what appears to be ham and lettuce.
+     - Cherry tomatoes.
+     - Orange slices.
+
+   - **Ken's Lunch:**
+     - A bottle of water.
+     - A sandwich with whole grain bread.
+     - Broccoli and carrot sticks.
+",9520.099401473999,1747,
+601,Which air temperature was measured within the outlined area shown?,"['-24°C', '3°C', '-4°C']",0,0,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image is a temperature map showing air temperatures across a portion of the Western Hemisphere, including parts of North and Central America, and the Arctic region. Here's a detailed breakdown:
+
+1. **Main Elements/Objects Visible:**
+   - A color gradient map indicating air temperatures.
+   - A white oval outline highlighting a specific area in the Arctic region.
+
+2. **Text or Labels:**
+   - Latitude and longitude lines are marked, with labels on the axes indicating degrees (",9173.389434814453,1652,
+4090,Which is this organism's scientific name?,"['diving beetle', 'Cybister sugillatus']",1,1,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image shows a beetle, likely an aquatic species, resting on a bed of small rocks or pebbles. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The primary subject is a beetle with a smooth, oval-shaped body.
+   - The beetle has a glossy, dark green or brownish exoskeleton.
+   - It has visible legs and antennae, typical of beetles.
+   - The background includes small rocks or pebbles, suggesting a natural or aquarium setting.
+
+2. **Text or Labels:**
+  ",8387.514591217041,1386,
+610,Identify the question that Stanley's experiment can best answer.,"['Do bananas develop more brown spots when they are kept at room temperature compared to in a cold refrigerator?', 'Do bananas develop more brown spots if they are kept in bags with holes compared to bags without holes?']",1,1,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image shows a bunch of bananas resting on a wooden surface. Here’s a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - A cluster of bananas, primarily green with hints of yellow, indicating they are not fully ripe.
+   - The bananas are bound together at the stem with a piece of plastic wrap.
+
+2. **Text or Labels:**
+   - There are no visible text or labels on the bananas or in the surrounding area.
+
+3. **Spatial Relationships:**
+   - The bananas are positioned",7870.5785274505615,1695,
+1289,Why did young Mae look at the stars?,"['She wanted to watch the weather.', 'She wanted to travel to outer space.']",1,1,Visual-RLM-Lite,True,True,True,language science,"[Image Analysis]
+The image shows a person wearing an orange astronaut suit, which is typically associated with NASA. Here are the relevant details:
+
+1. **Main Elements/Objects Visible:**
+   - The person is wearing an orange space suit, which includes a helmet held under one arm.
+   - The suit has several patches, including a NASA logo and a mission patch.
+
+2. **Text or Labels:**
+   - The NASA logo is visible on the suit.
+   - There is a mission patch on the suit, which is common for astronauts.
+",7296.384572982788,1445,
+3534,What can happen to a sperm and an egg?,"['They can turn into spores.', 'They can fuse and form fertilized eggs.']",1,1,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image illustrates the life cycle of a moss plant, focusing on the stages from spore production to adult plant development. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - Adult moss plants
+   - Spore capsule
+   - Spores
+   - Thin brown stalk
+   - Sperm
+
+2. **Text or Labels:**
+   - ""Spore capsule"" is labeled at the top of an adult moss plant.
+   - ""Spores"" are shown being released from the spore capsule.
+   - ""Spore starting to grow"" indicates the i",10236.089944839478,1791,
+1009,Which property do these four objects have in common?,"['flexible', 'hard', 'slippery']",2,2,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image contains four distinct objects, each with a label beneath it. Here's a detailed description:
+
+1. **Main Elements/Objects:**
+   - **Dish Soap:** Illustrated as a green liquid being poured from a bottle.
+   - **Ice Hockey Rink:** Depicted as a flat, smooth surface with markings typical of a hockey rink.
+   - **Yogurt:** A container labeled ""Strawberry Fruit yogurt,"" showing a pinkish substance inside.
+   - **Butter:** Shown as a solid block with a few slices cut from it.",8237.76888847351,1656,
+3843,Which i in column 2?,"['the pond', 'the fast-food restaurant', 'the police department', 'the grocery store']",1,1,Visual-RLM-Lite,True,True,True,social science,"[Image Analysis]
+The image is a grid map of a small town with labeled sections. Here's a detailed description:
+
+1. **Main Elements/Objects:**
+   - The map is divided into a 3x4 grid, with rows labeled A to C and columns labeled 1 to 4.
+   - Each grid cell contains a specific location or landmark.
+
+2. **Text or Labels:**
+   - **A1:** Pond
+   - **A3:** Police Department
+   - **A4:** Grocery Store
+   - **B1:** Fire Department
+   - **B2:** Parking Lot (unlabeled but visible)
+   - **C2:** Fast-Food R",8882.599115371704,1601,
+2762,"Complete the statement.
+Hydrogen peroxide is ().","['a compound', 'an elementary substance']",0,0,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image depicts a molecular structure diagram of hydrogen peroxide. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The diagram shows a molecular structure consisting of two oxygen atoms and two hydrogen atoms.
+
+2. **Text or Labels:**
+   - Each atom is labeled with its chemical symbol: ""H"" for hydrogen and ""O"" for oxygen.
+
+3. **Spatial Relationships:**
+   - The two oxygen atoms are connected by a single bond.
+   - Each oxygen atom is also bonded to a",5745.309829711914,1240,
+156,Is marble a mineral or a rock?,"['rock', 'mineral']",0,0,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image shows three pieces of a material that appear to be marble. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - Three chunks of a solid material with a smooth, polished appearance.
+   - The material has a distinct pattern with layers or bands of different shades of gray and white.
+
+2. **Text or Labels:**
+   - There are no visible text or labels in the image.
+
+3. **Spatial Relationships:**
+   - The pieces are stacked or placed closely together, wit",7128.58772277832,1541,
+1492,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,"['The magnitude of the magnetic force is the same in both pairs.', 'The magnitude of the magnetic force is greater in Pair 2.', 'The magnitude of the magnetic force is greater in Pair 1.']",1,1,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image shows two pairs of magnets labeled ""Pair 1"" and ""Pair 2."" Here's a detailed description:
+
+1. **Main Elements/Objects:**
+   - Each pair consists of two U-shaped magnets.
+   - The magnets are colored green and pink, with each color representing a different pole.
+
+2. **Text or Labels:**
+   - The poles of the magnets are labeled with ""N"" for North and ""S"" for South.
+
+3. **Spatial Relationships:**
+   - **Pair 1:** The magnets are positioned with opposite poles facing each o",8426.303148269653,1732,
+1142,"Is the following statement about our solar system true or false?
+75% of the planets are made mainly of rock.","['true', 'false']",1,1,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image is a table with three columns and several rows, detailing information about planets in our solar system. Here's a breakdown of the elements:
+
+1. **Main Elements/Objects:**
+   - The table lists planets and their characteristics.
+
+2. **Text or Labels:**
+   - The columns are labeled as ""Planet,"" ""Volume (billions of km³),"" and ""Primary composition.""
+
+3. **Spatial Relationships:**
+   - Each row corresponds to a different planet, with its volume and primary composition list",8758.477449417114,1505,
+1622,Which of the following could Hector's test show?,"['whether the filter was clogged', 'the amount of bacteria in the water before it was filtered', 'whether an inexpensive filter would become clogged more often']",0,0,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image shows a person, likely an engineer or technician, working at a water treatment facility. Here’s a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - A person wearing a red hard hat and an orange safety vest, indicating a focus on safety and possibly a construction or industrial setting.
+   - The person is inspecting or working on a large pipe, which is part of a water treatment system.
+   - The pipe is connected to a valve or gauge, which the person is a",8908.306360244751,1828,
+2740,Which of the following fossils is younger? Select the more likely answer.,"['fern', 'palm leaf']",1,1,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image depicts three distinct layers of sediment, each containing a different fossil. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - **Top Layer:** Contains a small, oval-shaped fossil.
+   - **Middle Layer:** Contains a fossil resembling a fan or leaf-like structure.
+   - **Bottom Layer:** Contains a long, segmented fossil, possibly resembling a fern or similar plant.
+
+2. **Text or Labels:**
+   - The image is labeled with ""shallower"" at the top and",8337.59617805481,1429,
+425,Look at the models of molecules below. Select the elementary substance.,"['acetaldehyde', 'hydrazine', 'ozone']",2,2,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image displays three molecular models, each labeled with the name of the compound it represents. Below the models, there is a color key indicating the elements present in the molecules:
+
+1. **Main Elements/Objects:**
+   - **Hydrazine:** Composed of white (hydrogen), blue (nitrogen), and gray (carbon) spheres. The model shows two nitrogen atoms connected by a single bond, each bonded to two hydrogen atoms.
+   - **Acetaldehyde:** Composed of white (hydrogen), gray (carbon), an",8317.13843345642,1816,
+2326,What is the expected ratio of offspring with dumbo ears to offspring with normal ears? Choose the most likely ratio.,"['3:1', '0:4', '2:2', '4:0', '1:3']",1,1,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image appears to be a Punnett square, which is a diagram used in genetics to predict the genotypes of offspring from a particular cross or breeding experiment. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - A 2x2 grid, which is typical for a Punnett square representing a monohybrid cross.
+
+2. **Text or Labels:**
+   - The letter ""E"" is used multiple times. It appears at the top and left side of the grid, indicating the alleles from each parent.
+   ",7441.853761672974,1813,
+550,Does this passage describe the weather or the climate?,"['climate', 'weather']",1,1,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image depicts a coastal scene with the following elements:
+
+1. **Main Elements/Objects Visible:**
+   - A long seawall or promenade running parallel to the ocean.
+   - Buildings of various colors and architectural styles lining the street adjacent to the seawall.
+   - The ocean with visible waves lapping against the seawall.
+   - Clear blue sky with no visible clouds.
+
+2. **Text or Labels:**
+   - There are no visible text or labels in the image.
+
+3. **Spatial Relationships:**",6942.365407943726,1320,
+1737,What can Gordon and Ariel trade to each get what they want?,"[""Ariel can trade her broccoli for Gordon's oranges."", ""Gordon can trade his tomatoes for Ariel's carrots."", ""Ariel can trade her almonds for Gordon's tomatoes."", ""Gordon can trade his tomatoes for Ariel's broccoli.""]",3,0,Visual-RLM-Lite,False,True,True,social science,"[Image Analysis]
+The image is a table with two columns, each listing items that two individuals, Gordon and Ariel, want. Here's a detailed description:
+
+1. **Main Elements/Objects:**
+   - Two columns labeled with the names ""Gordon"" and ""Ariel.""
+   - Lists of items under each name.
+
+2. **Text or Labels:**
+   - The left column is labeled ""Items Gordon wants.""
+   - The right column is labeled ""Items Ariel wants.""
+
+3. **Spatial Relationships:**
+   - The columns are side by side, with Gordon's list o",8989.653825759888,1794,
+2358,Which of the following best describes a community in the Great Sand Dunes?,"['the grasses and the prairie sunflowers', ""the Ord's kangaroo rats"", 'the grasses, the water, and the sand dunes']",0,0,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image depicts a landscape featuring the Great Sand Dunes, with the following elements:
+
+1. **Main Elements/Objects Visible:**
+   - **Sand Dunes:** The foreground is dominated by large, rolling sand dunes. These dunes have smooth, flowing shapes with shadows indicating the direction of sunlight.
+   - **Mountains:** In the background, there is a range of rugged mountains with visible peaks. The mountains appear to be rocky and are likely part of a larger mountain range.
+   - *",12246.490716934204,1684,
+2945,Which solution has a higher concentration of blue particles?,"['Solution B', 'neither; their concentrations are the same', 'Solution A']",2,2,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image shows two Erlenmeyer flasks labeled as ""Solution A"" and ""Solution B."" Each flask contains a liquid with blue particles suspended in it. Here’s a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - Two Erlenmeyer flasks, each containing a liquid with blue particles.
+
+2. **Text or Labels:**
+   - The flask on the left is labeled ""Solution A.""
+   - The flask on the right is labeled ""Solution B.""
+   - Both flasks have a label indicating ""Solvent volume: 45 mL.",8614.272356033325,1414,
+1950,Which animal's skin is better adapted as a warning sign to ward off predators?,"['lichen katydid', 'flamboyant cuttlefish']",1,1,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image shows a lionfish, a marine fish known for its distinctive appearance and venomous spines. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The primary subject is a lionfish, characterized by its vibrant coloration and long, flowing spines.
+   - The fish displays a pattern of red, white, and brown stripes.
+
+2. **Text or Labels:**
+   - There are no visible text or labels in the image.
+
+3. **Spatial Relationships:**
+   - The lionfish is centered ",7683.173179626465,1349,
+1471,Which statement describes the Steigerwald Forest ecosystem?,"['It has soil that is rich in nutrients.', 'It has a small amount of rain or snow.', 'It has soil that is poor in nutrients.']",0,0,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image depicts a forest scene, which can help in understanding the Steigerwald Forest ecosystem. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - **Trees:** The forest is dense with tall, mature trees. The trunks are straight and relatively close together, indicating a well-established forest.
+   - **Underbrush:** There is a layer of green vegetation covering the forest floor, suggesting a healthy undergrowth.
+   - **Ground Cover:** The ground appear",8344.207048416138,1505,
+157,"Complete the statement.
+Ethane is ().","['an elementary substance', 'a compound']",1,1,Visual-RLM-Lite,True,True,True,natural science,"[Image Analysis]
+The image depicts a molecular structure of ethane. Here's a detailed description:
+
+1. **Main Elements/Objects Visible:**
+   - The image shows a molecular model consisting of two carbon atoms and six hydrogen atoms.
+
+2. **Text or Labels:**
+   - Each carbon atom is labeled with a ""C.""
+   - Each hydrogen atom is labeled with an ""H.""
+
+3. **Spatial Relationships:**
+   - The two carbon atoms are connected by a single bond.
+   - Each carbon atom is bonded to three hydrogen atoms.
+   - ",7731.01019859314,1341,

@@ -1,0 +1,41 @@
+{
+  "overall_accuracy": {
+    "Direct-LVLM": 0.9,
+    "LVLM-CoT": 0.8866666666666667,
+    "Visual-RLM-Lite": 0.8466666666666667
+  },
+  "accuracy_by_type": {
+    "Image-only": {
+      "Direct-LVLM": 0.9,
+      "LVLM-CoT": 0.78,
+      "Visual-RLM-Lite": 0.9
+    },
+    "Text-only": {
+      "Direct-LVLM": 0.92,
+      "LVLM-CoT": 0.98,
+      "Visual-RLM-Lite": 0.68
+    },
+    "Both": {
+      "Direct-LVLM": 0.88,
+      "LVLM-CoT": 0.9,
+      "Visual-RLM-Lite": 0.96
+    }
+  },
+  "key_finding": "Visual-RLM-Lite achieves highest accuracy (96%) on questions requiring BOTH image and text integration",
+  "vrlm_vs_direct": {
+    "vrlm_only_correct": 8,
+    "direct_only_correct": 16,
+    "both_correct": 119,
+    "both_wrong": 7
+  },
+  "token_usage": {
+    "Direct-LVLM": 477.18,
+    "LVLM-CoT": 768.0733333333334,
+    "Visual-RLM-Lite": 1143.1866666666667
+  },
+  "latency_seconds": {
+    "Direct-LVLM": 1.5028308391571046,
+    "LVLM-CoT": 4.195278768539429,
+    "Visual-RLM-Lite": 5.833135704994202
+  }
+}

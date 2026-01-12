@@ -1,0 +1,43 @@
+{
+  "overall_accuracy": {
+    "accuracy": {
+      "Direct-LVLM": 0.9,
+      "LVLM-CoT": 0.8866666666666667,
+      "Visual-RLM-Lite": 0.8466666666666667
+    },
+    "correct": {
+      "Direct-LVLM": 135,
+      "LVLM-CoT": 133,
+      "Visual-RLM-Lite": 127
+    },
+    "total": {
+      "Direct-LVLM": 150,
+      "LVLM-CoT": 150,
+      "Visual-RLM-Lite": 150
+    },
+    "accuracy_pct": {
+      "Direct-LVLM": 90.0,
+      "LVLM-CoT": 88.66666666666667,
+      "Visual-RLM-Lite": 84.66666666666667
+    }
+  },
+  "accuracy_by_type": {
+    "Both": {
+      "Direct-LVLM": 0.88,
+      "LVLM-CoT": 0.9,
+      "Visual-RLM-Lite": 0.96
+    },
+    "Image-only": {
+      "Direct-LVLM": 0.9,
+      "LVLM-CoT": 0.78,
+      "Visual-RLM-Lite": 0.9
+    },
+    "Text-only": {
+      "Direct-LVLM": 0.92,
+      "LVLM-CoT": 0.98,
+      "Visual-RLM-Lite": 0.68
+    }
+  },
+  "timestamp": "2026-01-11T23:00:50.322297",
+  "n_samples": 150
+}
